@@ -10,3 +10,7 @@ img {
 h1, h2 {
     color: #006109;
 }
+a:hover {
+    background-color: #FFF317;
+    color: #6D00A3;
+}
