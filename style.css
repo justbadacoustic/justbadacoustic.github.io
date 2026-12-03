@@ -13,7 +13,12 @@ h1, h2 {
 a {
     color: #006109;
 }
-a:hover {
+a:hover, a:focus-visible {
     background-color: #FFF317;
     color: #6D00A3;
+}
+nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
 }
